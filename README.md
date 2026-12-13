@@ -1,6 +1,6 @@
 # Hi, I'm Thakoon 🤓😎😎😎😎😎
 
-3rd Year Computer Science student at King Mongkut's University of Technology Thonburi (KMUTT), Bangkok, graduating in 2028. I focus on **full-stack software engineering**: web apps, REST APIs, database-driven systems and real-time features.
+3rd Year Computer Science student at King Mongkut's University of Technology Thonburi (KMUTT), Bangkok, graduating in 2028. I focus on **full-stack software engineering** and also learning on **machine learning and artificial intelligence**: web apps, REST APIs, database-driven systems and real-time features.
 
 <!-- PLACEHOLDER: optional banner image
 ![Banner](assets/banner.png)
