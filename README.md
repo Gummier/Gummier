@@ -21,4 +21,4 @@
 
 ## Contact
 
-📫 gammyhaz@gmail.com · [LinkedIn](https://www.linkedin.com/in/TODO-your-handle)
+📫 gammyhaz@gmail.com · [LinkedIn]((https://www.linkedin.com/in/thakoon-wongka-in-208792321/))
